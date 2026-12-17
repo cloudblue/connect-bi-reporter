@@ -21,6 +21,8 @@ psycopg2-binary = "^2.9.6"
 pyjwt = "^2.8.0"
 azure-storage-blob = "^12.19.0"
 connect-extension-utils = "^1.2.0"
+# connect-eaas-core imports pkg_resources at runtime, and setuptools 82 no longer ships it
+setuptools = "<82"
 
 [tool.poetry.dev-dependencies]
 pytest = ">=6.1.2,<8"
