@@ -31,7 +31,7 @@ pytest-mock = "^3.3.1"
 mock = { version = "^4.0.3", markers = "python_version < '3.8'" }
 coverage = {extras = ["toml"], version = ">=7.6.1,<8"}
 flake8 = ">=3.8,<6"
-flake8-bugbear = ">=20,<23"
+flake8-bugbear = ">=23.3.12,<24"
 flake8-cognitive-complexity = "^0.1"
 flake8-commas = "~2.0"
 flake8-future-import = "~0.4"
