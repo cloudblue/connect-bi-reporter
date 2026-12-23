@@ -41,7 +41,7 @@ flake8-comprehensions = "^3.3.1"
 flake8-debugger = "^4.0.0"
 flake8-eradicate = "^1.0.0"
 flake8-string-format = "^0.3.0"
-pytest-asyncio = "^0.15.1"
+pytest-asyncio = "^0.23.8"
 pytest-factoryboy = "^2.6.0"
 
 
