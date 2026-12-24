@@ -19,7 +19,7 @@
     "precommit": "npm run test && npm run lint-format && npm run build"
   },
   "dependencies": {
-    "@cloudblueconnect/connect-ui-toolkit": "^31.1.0",
+    "@cloudblueconnect/connect-ui-toolkit": "^34.5.0",
     "filesize": "^10.1.0",
     "vue": "^3.5.47",
     "vue-router": "^4.3.0"
