@@ -40,6 +40,11 @@ updates:
     # Room for the major updates that come as their own pull requests, next to the monthly group.
     open-pull-requests-limit: 5
     groups:
+      # @vitest/coverage-v8 only installs next to the vitest of the same major, so they move together.
+      vitest:
+        applies-to: version-updates
+        patterns: ["vitest", "@vitest/*"]
+        update-types: ["major"]
       npm-dependencies:
         applies-to: version-updates
         patterns: ["*"]
