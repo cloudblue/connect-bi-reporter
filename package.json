@@ -21,7 +21,7 @@
   "dependencies": {
     "@cloudblueconnect/connect-ui-toolkit": "^31.1.0",
     "filesize": "^10.1.0",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vue-router": "^4.3.0"
   },
   "devDependencies": {
